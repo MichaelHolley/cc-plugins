@@ -157,6 +157,32 @@
       "author": {
         "name": "shadcn"
       }
+    },
+    {
+      "name": "slow-down",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/triskweline/skills.git",
+        "path": "skills/slow-down",
+        "sha": "d054da3149eb424b6067eab60249b79e62ef53d3"
+      },
+      "description": "Slows down a conversation where the agent raised more open questions, decisions or findings than you can take in at once, going through them one item at a time with options and a recommendation.",
+      "author": {
+        "name": "Henning Koch"
+      }
+    },
+    {
+      "name": "diff-tour",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/triskweline/skills.git",
+        "path": "skills/diff-tour",
+        "sha": "d054da3149eb424b6067eab60249b79e62ef53d3"
+      },
+      "description": "Narrates a diff you did not write but must review as a tour: chapters in a reading order that builds understanding, with every hunk shown beside prose and a mark for how carefully it deserves to be read.",
+      "author": {
+        "name": "Henning Koch"
+      }
     }
   ]
 }
