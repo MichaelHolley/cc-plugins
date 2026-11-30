@@ -25,6 +25,15 @@ Each skill is `skills/<name>/SKILL.md` with YAML frontmatter:
 
 Do not name third-party skills in `README.md`. The list changes with every import, so the README only says that they exist.
 
+Keep the "My skills" section in sync with `skills/`:
+
+- Adding, renaming or removing a skill updates its entry in the same change.
+- Each entry has the emoji, a link to its `SKILL.md`, a two to three sentence description, and an install block.
+- Skills with `disable-model-invocation: true` are marked `(manual)`.
+- An install block lists the skill first, then any skill it references by name.
+- Put a new skill under the fitting group, or add a group when none fits.
+- Changing what a skill does updates its description.
+
 ## Writing style
 
 Never use em dashes (—). Use normal dashes (-) instead.
