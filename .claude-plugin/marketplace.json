@@ -21,7 +21,7 @@
         "source": "git-subdir",
         "url": "https://github.com/mattpocock/skills.git",
         "path": "skills/productivity/writing-for-agents",
-        "sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+        "sha": "9d775f407fb793553675fbe2c12749c89263825d"
       },
       "description": "Reference for writing documents an agent consumes - skills, AGENTS.md/CLAUDE.md, and other agent-facing docs - using the same principles that make each one predictable.",
       "author": {
@@ -34,7 +34,7 @@
         "source": "git-subdir",
         "url": "https://github.com/mattpocock/skills.git",
         "path": "skills/engineering/to-spec",
-        "sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+        "sha": "9d775f407fb793553675fbe2c12749c89263825d"
       },
       "description": "Turn the current conversation into a spec and publish it to the project issue tracker - synthesis of what you've already discussed, no interview.",
       "author": {
@@ -47,7 +47,7 @@
         "source": "git-subdir",
         "url": "https://github.com/mattpocock/skills.git",
         "path": "skills/engineering/to-tickets",
-        "sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+        "sha": "9d775f407fb793553675fbe2c12749c89263825d"
       },
       "description": "Break a plan, spec, or conversation into tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker.",
       "author": {
@@ -60,7 +60,7 @@
         "source": "git-subdir",
         "url": "https://github.com/mattpocock/skills.git",
         "path": "skills/productivity/handoff",
-        "sha": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d"
+        "sha": "9d775f407fb793553675fbe2c12749c89263825d"
       },
       "description": "Compact the current conversation into a handoff document for another agent to pick up.",
       "author": {
@@ -73,7 +73,7 @@
         "source": "git-subdir",
         "url": "https://github.com/DietrichGebert/ponytail.git",
         "path": "skills/ponytail",
-        "sha": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846"
+        "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
       },
       "description": "Forces the laziest solution that actually works - YAGNI, stdlib before custom code, native features before dependencies, one line before fifty.",
       "author": {
@@ -86,7 +86,7 @@
         "source": "git-subdir",
         "url": "https://github.com/DietrichGebert/ponytail.git",
         "path": "skills/ponytail-review",
-        "sha": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846"
+        "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
       },
       "description": "Quality review of a change - checks logic, safety, behavior under load, test coverage of risky code, performance, and whether every line is needed.",
       "author": {
@@ -99,11 +99,63 @@
         "source": "git-subdir",
         "url": "https://github.com/Leonxlnx/taste-skill.git",
         "path": "skills/taste-skill",
-        "sha": "f6b76575f949707b4e3c37cd86cb44b0b98643e8"
+        "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
       },
       "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns - infers the design direction from the brief and ships interfaces that do not look templated.",
       "author": {
         "name": "Leon Lin"
+      }
+    },
+    {
+      "name": "research",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mattpocock/skills.git",
+        "path": "skills/engineering/research",
+        "sha": "9d775f407fb793553675fbe2c12749c89263825d"
+      },
+      "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo.",
+      "author": {
+        "name": "Matt Pocock"
+      }
+    },
+    {
+      "name": "emil-design-eng",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills/emil-design-eng",
+        "sha": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+      },
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great.",
+      "author": {
+        "name": "Emil Kowalski"
+      }
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/skills.git",
+        "path": "skills/frontend-design",
+        "sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+      },
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one.",
+      "author": {
+        "name": "Anthropic"
+      }
+    },
+    {
+      "name": "improve",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/shadcn/improve.git",
+        "path": "skills/improve",
+        "sha": "cac56e1ebd3c279aa9153616cfeac7b174ab90f9"
+      },
+      "description": "Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for other agents to execute.",
+      "author": {
+        "name": "shadcn"
       }
     }
   ]
