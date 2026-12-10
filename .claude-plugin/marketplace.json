@@ -183,6 +183,19 @@
       "author": {
         "name": "Henning Koch"
       }
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "pstack/skills/unslop",
+        "sha": "d618077ddf2fa8e8f35e0616b18c8692677a4efb"
+      },
+      "description": "Cut AI tells from any writing.",
+      "author": {
+        "name": "Cursor"
+      }
     }
   ]
 }
