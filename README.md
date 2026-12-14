@@ -78,7 +78,7 @@ From a scoped change to a merged PR. Each skill works on its own, and `ship-pr` 
 
 #### 📬 [`/file-pr`](skills/file-pr/SKILL.md)
 
-> Turns already-committed work into a concise pull request. Checks for an existing PR, finds the base, writes a title that follows the repo's history and a body that explains why. Pass `auto` to skip every confirmation.
+> Turns already-committed work into a concise pull request. Checks for an existing PR, finds the base, writes a title that follows the repo's history and a body that explains why and flags where the change diverged from the plan or issue. Pass `auto` to skip every confirmation.
 
 <details>
 <summary>Install this skill</summary>
