@@ -20,13 +20,17 @@ Expected input from the user:
 
 If intent source is missing but a PR is provided, check the PR description for linked issues (e.g. `Closes #42`, `Fixes #42`, bare `#42` references) before asking - fetch the linked issue and use it as the intent source. Only ask if no intent can be found this way.
 
+When the intent source is an issue, always read its comments too. Comments often refine, narrow or override the original body; later decisions take precedence over the body.
+
+If the issue references a parent (e.g. `Part of #N`, `Parent: #N`, or a native parent link), read the parent and its comments too. The parent gives context and constraints; the child issue's own scope still defines what the change must do.
+
 # High-level behavior
 
 Follow this approach strictly in order:
 
 ## Step 1 - Extract intent
 
-Extract the structured intent from the provided source. Produce:
+Extract the structured intent from the provided source (for issues: body, comments and parent). Produce:
 
 - **Goal** - one-sentence summary of the intent
 - **Scope** - what is in and out of scope (inferred if not explicit)
@@ -59,5 +63,6 @@ Produce a structured report following [REPORT_FORMAT.md](REPORT_FORMAT.md). Keep
 - **Closed or missing issue:** Warn the user and ask whether to continue with whatever body is available.
 - **Large diff:** Focus on files most relevant to the stated intent. Note if coverage was partial.
 - **No tests:** Call it out under implementation quality, but do not block the review.
+- **Conflicting comments:** If comments contradict the issue body or each other, surface the conflict in the report and state which version you used.
 - **Ambiguous intent:** Surface the ambiguity in the report rather than silently resolving it.
 - **PR not yet open:** Fall back to branch diff; note that no PR description was available.

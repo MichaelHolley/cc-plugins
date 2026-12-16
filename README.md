@@ -121,7 +121,7 @@ From a scoped change to a merged PR. Each skill works on its own, and `ship-pr` 
 
 #### 🎯 [`/matches-intent`](skills/matches-intent/SKILL.md)
 
-> Checks whether a PR, branch or diff actually does what it was meant to do. Extracts the goal and acceptance criteria from an issue or pasted spec, then reports what matches, what is missing and what diverges.
+> Checks whether a PR, branch or diff actually does what it was meant to do. Extracts the goal and acceptance criteria from an issue (including its comments and parent) or pasted spec, then reports what matches, what is missing and what diverges.
 
 <details>
 <summary>Install this skill</summary>
