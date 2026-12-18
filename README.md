@@ -50,7 +50,7 @@ From a scoped change to a merged PR. Each skill works on its own, and `ship-pr` 
 
 #### 🚢 [`/ship-pr`](skills/ship-pr/SKILL.md)
 
-> The full cycle for a feature, bugfix or change request: captures intent, branches, plans with a subagent, implements with tests, validates, files the PR and works through review. Every step has a gate that must hold before the next one starts.
+> The full cycle for a feature, bugfix or change request: captures intent, branches, plans with a subagent, implements with tests, validates, and files the PR. Every step has a gate that must hold before the next one starts.
 
 <details>
 <summary>Install this skill</summary>
