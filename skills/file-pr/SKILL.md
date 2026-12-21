@@ -1,24 +1,26 @@
 ---
 name: file-pr
 description: File a concise pull request. Use when the user asks to file, open, or create a PR.
-argument-hint: <auto>
+argument-hint: [draft]
 ---
 
 # File PR
 
 Turn already-committed work into a pull request. For taking a change from intent through implementation to a merged PR, that is `ship-pr`.
 
-When invoked with `auto`, never stop for confirmation: update an existing PR instead of asking, take the base you determined without confirming, and open the PR without showing it first.
+By default, never stop for confirmation: update an existing PR instead of asking, take the base you determined without confirming, and open the PR without showing it first.
+
+When invoked with `draft`, treat it as a hint to check in with the user before acting: ask before updating an existing PR, confirm the base when it is not the repo default, and show the title and body for approval before opening the PR.
 
 ## Workflow
 
 ### 1. Check for an existing PR
 
-Check whether the current branch already has a pull request open. If one does, report its URL and ask whether to update it; create only when the branch has none. **Done when** you have confirmed the branch has no open PR, or the user has chosen to update the existing one.
+Check whether the current branch already has a pull request open. If one does, update it and report its URL (with `draft`, ask first); create only when the branch has none. **Done when** you have confirmed the branch has no open PR, or have chosen to update the existing one.
 
 ### 2. Establish base and diff
 
-Determine the base branch - the repo default unless the branch was cut from another, in which case confirm. Read the commits and changed files this branch carries on top of that base. **Done when** you can name every commit and every file the PR carries.
+Determine the base branch - the repo default unless the branch was cut from another, in which case use that one (with `draft`, confirm). Read the commits and changed files this branch carries on top of that base. **Done when** you can name every commit and every file the PR carries.
 
 ### 3. Write the title
 
@@ -39,4 +41,4 @@ Keep the whole thing to what a reviewer needs - file-by-file inventory belongs i
 
 ### 5. File it
 
-Push the branch, setting its upstream explicitly if it has none. Show the title and body, confirm with the user, then open the pull request. **Done when** the PR exists and its URL is reported.
+Push the branch, setting its upstream explicitly if it has none. Open the pull request (with `draft`, show the title and body and confirm with the user first). **Done when** the PR exists and its URL is reported.
