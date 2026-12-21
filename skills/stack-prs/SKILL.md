@@ -56,7 +56,7 @@ Build bottom-up, one layer per PR:
 
 Once every layer is committed, `gh stack submit --auto --open` pushes all branches and opens the chained PRs. Its generated titles and bodies are placeholders, so rewrite each one:
 
-- **`file-pr` available** - check out each branch, bottom-up, and invoke `file-pr` with `auto`. The PR exists already, so it updates it. Its base is the branch below, not the repo default.
+- **`file-pr` available** - check out each branch, bottom-up, and invoke `file-pr`. The PR exists already, so it updates it. Its base is the branch below, not the repo default.
 - **Otherwise** - run `gh pr edit <branch> --title ... --body ...` per PR:
   - **Title** - match the repo's recent history, 72 characters or fewer, stating why the change matters rather than listing the diff.
   - **Body** - the problem in plain language, then the solution in a line or two and how to verify it. No file inventory. Close with a short call on whether it needs human review and why. Fill the repo's PR template if it has one.
