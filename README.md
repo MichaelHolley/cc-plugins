@@ -63,19 +63,6 @@ From a scoped change to a merged PR. Each skill works on its own, and `ship-pr` 
 
 </details>
 
-#### 📦 [`/ship-it`](skills/ship-it/SKILL.md)
-
-> Implements a scoped change and commits it locally, without a PR. Drafts a spec, grills you on open decisions, builds with tests, runs validation until green and confirms before committing. The lighter sibling of `ship-pr`.
-
-<details>
-<summary>Install this skill</summary>
-
-> ```bash
-> npx skills add michaelholley/cc-plugins/skills --skill ship-it
-> ```
-
-</details>
-
 #### 📬 [`/file-pr`](skills/file-pr/SKILL.md)
 
 > Turns already-committed work into a concise pull request. Checks for an existing PR, finds the base, writes a title that follows the repo's history and a body that explains why and flags where the change diverged from the plan or issue. Runs without confirmation by default; pass `draft` to be asked before it updates, picks a base, or opens the PR.
